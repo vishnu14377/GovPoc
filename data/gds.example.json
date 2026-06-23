@@ -1,0 +1,41 @@
+{
+  "_comment": "Example golden data set (GDS). Every ID and title here is fake and only shows the schema. Copy to data/gds.json (gitignored) and replace the entries with your own alerts and expected PG documents. One entry per (alert, expected PG document) pair; the expected doc_id is <practice_area>_PN_<echo_id>. practice_area is BANKINGANDFINANCE, FINANCIALSERVICES or DISPUTERESOLUTION. evaluate is optional (default true); false keeps the alert in the practice-area lookup but leaves it out of every score.",
+  "entries": [
+    {
+      "practice_area": "BANKINGANDFINANCE",
+      "alert_id": "0AAA-1111-BBBB-2222-00000-00",
+      "alert_title": "Example regulator publishes guidance on loan documentation",
+      "pg_title": "Example practice note: loan documentation",
+      "echo_id": "1000001"
+    },
+    {
+      "practice_area": "BANKINGANDFINANCE",
+      "alert_id": "0AAA-1111-BBBB-2222-00000-00",
+      "alert_title": "Example regulator publishes guidance on loan documentation",
+      "pg_title": "Example practice note: execution of finance documents",
+      "echo_id": "1000002"
+    },
+    {
+      "practice_area": "FINANCIALSERVICES",
+      "alert_id": "0BBB-2222-CCCC-3333-00000-00",
+      "alert_title": "Example regulator consults on conduct rules",
+      "pg_title": "Example practice note: conduct of business rules",
+      "echo_id": "2000001"
+    },
+    {
+      "practice_area": "DISPUTERESOLUTION",
+      "alert_id": "0CCC-3333-DDDD-4444-00000-00",
+      "alert_title": "Example court publishes updated procedure guidance",
+      "pg_title": "Example practice note: case management",
+      "echo_id": "3000001"
+    },
+    {
+      "practice_area": "BANKINGANDFINANCE",
+      "alert_id": "0DDD-4444-EEEE-5555-00000-00",
+      "alert_title": "Example alert kept for practice-area routing only",
+      "pg_title": "Example practice note: listing debt securities",
+      "echo_id": "1000003",
+      "evaluate": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Secrets (keep the template)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+.venv_*/
+venv/
+env/
+
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node (not used today, kept for safety)
+node_modules/
+
+# Proprietary / large data: source XMLs, logs, vector DBs, reports, spreadsheets,
+# the real golden data set and exclude list. Only the fake examples are tracked.
+/data/*
+!/data/gds.example.json
+!/data/pg_exclude.example.json
+gds.json
+pg_exclude.json
+# GDS validation workbooks and Excel reports, wherever they are saved
+*.xlsx
+*.xlsm
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

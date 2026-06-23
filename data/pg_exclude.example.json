@@ -1,0 +1,4 @@
+{
+  "_comment": "Example exclude list for load_pg_corpus.py. The numbers are fake. List the PG document numbers (echo ids) to skip when loading a corpus folder, for example precedents and checklists when only practice notes should be indexed. Copy to data/pg_exclude.json (gitignored) or pass --exclude-file.",
+  "exclude_echo_ids": ["9000001", "9000002"]
+}

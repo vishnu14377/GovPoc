@@ -1,0 +1,19 @@
+# Agent orchestration, LLM + embeddings clients, vector store, config
+# Tested with google-adk 2.16 and openai 3.66; upper bounds stop the next major
+# release from installing untested.
+google-adk>=2.16.0,<3
+python-dotenv>=1.2.0
+openai>=1.30.0,<4
+qdrant-client>=1.17.0
+numpy>=1.26.0
+rank-bm25>=0.2.2
+
+# Source-document fetching for Government alerts (tools/document_fetcher.py)
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pdfplumber>=0.10.0
+python-docx>=1.1.0
+
+# Excel export (evaluate_gov.py, generate_gov_excel.py) and the optional
+# validation workbook in load_pg_corpus.py (--gds-workbook)
+openpyxl>=3.1.0
